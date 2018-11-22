@@ -1,0 +1,1 @@
+Carousel is a component that use the [Bootstrap "carousel" element](https://getbootstrap.com/docs/4.1/components/carousel/) and has its input provided by Angular.
